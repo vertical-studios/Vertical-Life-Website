@@ -24,7 +24,7 @@
     },
     {
       "_template": "hub",
-      "heading": "One ecosystem, four ways in",
+      "heading": "One ecosystem, three ways in",
       "body": "Work at the Atrium, or find the Vertical company built for where you are.",
       "tone": "dark",
       "tiles": [
@@ -44,11 +44,6 @@
           "title": "Vertical Wealth",
           "text": "Kingdom-minded financial growth and stewardship that helps believers align their resources with purpose.",
           "href": "/vertical-wealth"
-        },
-        {
-          "title": "Vertical Studios",
-          "text": "A creative hub for media, content and marketing that helps faith-based voices tell their stories with excellence.",
-          "href": "/vertical-studios"
         }
       ]
     },
@@ -162,7 +157,7 @@
       "heading": "Why Vertical Life exists",
       "tone": "white",
       "imageSide": "left",
-      "body": "People flourish when faith, purpose and work are integrated rather than separated, and people grow best in community, not isolation.\n\nVertical Life connects a family of Kingdom-minded companies under one roof: education through **Vertical Immersive**, financial stewardship through **Vertical Wealth**, and media and marketing through **Vertical Studios**. The Atrium gives that ecosystem a physical home.",
+      "body": "People flourish when faith, purpose and work are integrated rather than separated, and people grow best in community, not isolation.\n\nVertical Life connects a family of Kingdom-minded companies under one roof: education through **Vertical Immersive** and financial stewardship through **Vertical Wealth**. The Atrium gives that ecosystem a physical home.",
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/7cf58ec6-e2cb-4372-87cf-f7c335c7ff9a/mountainteambw2.jpg",
       "imageAlt": "Vertical Life team members",
       "buttons": [

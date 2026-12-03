@@ -26,7 +26,7 @@ The Atrium is built for Kingdom-minded businesses, nonprofits, educational initi
 
 If you work on your own, the solo memberships fit. If you lead a team, a private office gives you a room with a door that locks. Either way, you're part of the same community.
 
-The Atrium is also home base for Vertical Life, the parent brand of Vertical Immersive, Vertical Wealth and Vertical Studios.
+The Atrium is also home base for Vertical Life, the parent brand of Vertical Immersive and Vertical Wealth.
 
 ## The three packages
 

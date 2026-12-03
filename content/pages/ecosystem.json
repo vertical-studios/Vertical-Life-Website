@@ -1,6 +1,6 @@
 {
   "title": "What's the Ecosystem? Kingdom-Minded Companies | Vertical Life",
-  "description": "Meet Vertical Immersive, Vertical Wealth and Vertical Studios: the Kingdom-minded companies in Vertical Life's ecosystem, with the Atrium as their home.",
+  "description": "Meet Vertical Immersive and Vertical Wealth: the Kingdom-minded companies in Vertical Life's ecosystem, with the Atrium as their home.",
   "blocks": [
     {
       "_template": "hero",
@@ -72,15 +72,6 @@
           "body": "Leaving a legacy through Kingdom-minded financial growth and stewardship, helping believers align resources with purpose.",
           "linkLabel": "Explore Vertical Wealth",
           "linkHref": "/vertical-wealth"
-        },
-        {
-          "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/3d25ed0c-15fb-421e-9725-f759edebcb04/VS+white+bold+yellow+horizontal.png?format=750w",
-          "imageAlt": "Vertical Studios",
-          "imageIsLogo": true,
-          "title": "Media, content and marketing",
-          "body": "A creative hub that empowers faith-based voices to share their stories with excellence.",
-          "linkLabel": "Explore Vertical Studios",
-          "linkHref": "/vertical-studios"
         }
       ]
     },

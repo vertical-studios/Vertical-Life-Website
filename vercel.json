@@ -32,6 +32,11 @@
       "source": "/cart",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/vertical-studios",
+      "destination": "/ecosystem",
+      "permanent": true
     }
   ],
   "headers": [
