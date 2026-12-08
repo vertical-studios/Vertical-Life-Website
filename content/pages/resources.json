@@ -26,33 +26,33 @@
       "_template": "cards",
       "anchor": "downloads",
       "heading": "Free tools and guides",
-      "body": "Proven frameworks and practical guides to help you live with Kingdom purpose every day. Each one is a free PDF.",
+      "body": "Practical frameworks and guides to help you live with Kingdom purpose every day. Each one is a free PDF.",
       "style": "boxed",
       "tone": "dark",
       "items": [
         {
-          "eyebrow": "Free download",
+          "eyebrow": "Free Download",
           "title": "The Vertical Framework",
           "body": "A practical blueprint for living with Kingdom purpose in every area of life.",
           "linkLabel": "Download the Framework",
           "linkHref": "https://www.thevertical.life/s/The-Vertical-Framework.pdf"
         },
         {
-          "eyebrow": "Free download",
+          "eyebrow": "Free Download",
           "title": "Spiritual Fitcheck",
           "body": "A self-assessment to measure how aligned your life is with God's calling.",
           "linkLabel": "Download the Fitcheck",
           "linkHref": "https://www.thevertical.life/s/Spiritual-Fitcheck.pdf"
         },
         {
-          "eyebrow": "Free download",
+          "eyebrow": "Free Download",
           "title": "Creative Clarity Checklist",
           "body": "A simple filter to turn creative chaos into clear, God-aligned action.",
           "linkLabel": "Download the Checklist",
           "linkHref": "https://www.thevertical.life/s/Creative-Clarity-Checklist.pdf"
         },
         {
-          "eyebrow": "Free download",
+          "eyebrow": "Free Download",
           "title": "Financial Stewardship",
           "body": "A Kingdom guide to managing money with margin, purpose and impact.",
           "linkLabel": "Download the Guide",
@@ -63,7 +63,7 @@
     {
       "_template": "cards",
       "anchor": "podcast",
-      "heading": "Featured podcasts",
+      "heading": "Featured episodes",
       "body": "Conversations with faith-driven leaders, innovators and visionaries pursuing Kingdom impact in every sphere.",
       "style": "boxed",
       "tone": "dark",

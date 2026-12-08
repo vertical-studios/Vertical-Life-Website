@@ -1,6 +1,6 @@
 {
   "title": "Vertical Wealth | Kingdom-Minded Stewardship | Vertical Life",
-  "description": "Vertical Wealth offers Kingdom-minded financial planning that helps believers live boldly, give generously and leave a legacy, with a biblical lens.",
+  "description": "Vertical Wealth offers fiduciary, fee-based planning grounded in biblical stewardship, so believers can live boldly, give generously and leave a legacy.",
   "blocks": [
     {
       "_template": "hero",
@@ -15,7 +15,7 @@
         },
         {
           "label": "Schedule a Discovery Call",
-          "href": "/contact",
+          "href": "https://www.verticalwealth.life/",
           "style": "secondary"
         }
       ]
@@ -45,7 +45,7 @@
         },
         {
           "title": "Confidence",
-          "body": "Make decisions without anxiety, hands-on or hands-off."
+          "body": "Make decisions with a plan you understand, whether you're hands-on or hands-off."
         },
         {
           "title": "Calling",
@@ -68,7 +68,7 @@
       "buttons": [
         {
           "label": "Schedule a Discovery Call",
-          "href": "/contact",
+          "href": "https://www.verticalwealth.life/",
           "style": "primary"
         },
         {

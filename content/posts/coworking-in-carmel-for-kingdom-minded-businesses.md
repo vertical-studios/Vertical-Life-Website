@@ -18,7 +18,7 @@ faqs:
 
 If you run a business or nonprofit with faith at its center, you've probably felt the split. One version of you on Sunday, another on Monday.
 
-The Atrium exists so those two can finally meet. It's the physical home of Vertical Life, on N Meridian near Carmel at 10330 N Meridian St, Suite 300, Indianapolis, IN 46290. Inside, you'll find coworking, dedicated desks and private offices, all in one building, on purpose.
+The Atrium exists so those two can finally meet. It's the physical home of Vertical Life, at 10330 N Meridian St, Suite 300, Indianapolis, IN 46290, near Carmel. Inside, you'll find coworking, dedicated desks and private offices, all in one building, on purpose.
 
 ## Who the Atrium is for
 
@@ -47,7 +47,7 @@ Room credits are worth $10 each. Members use them to book meeting rooms, the pro
 Start by counting people, then count meetings.
 
 - **Choose Tier 1** if you're one person who needs a place to work without a fixed seat. Your 6 credits cover a 2-hour team meeting each month.
-- **Choose Tier 2** if you want a desk that's yours every day. Your 18 credits cover about 6 hours of meeting room time a month.
+- **Choose Tier 2** if you want a desk that's yours every day. Your 18 credits cover 6 hours of meeting room time a month.
 - **Choose a private office** if you have a team or need a space you can lock. Three team members are included, and 108 credits a quarter gives your team room to meet, record or gather.
 
 Not sure yet? That's what a tour is for.
@@ -64,7 +64,7 @@ Here's what that looks like day to day:
 - **Seminars and workshops.** Learning and collaboration with people who share your values. Your next collaborator might work down the hall.
 - **Rooms most offices don't have.** Meeting rooms, a production studio and a performance space, on site.
 
-Our values are Intention, Service, Innovation, Transformation and Achievement. Our tagline, Achieving Immeasurably More, comes from Ephesians 3:20: God is able to do far more than we ask or imagine. That's the posture we bring to Monday morning.
+Our values are Intention, Service, Innovation, Transformation and Achievement. Our tagline, Achieving Immeasurably More, comes from Ephesians 3:20: God is able to do immeasurably more than all we ask or imagine. That's the posture we bring to Monday morning.
 
 ## How to visit
 

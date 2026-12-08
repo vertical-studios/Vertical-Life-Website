@@ -1,5 +1,5 @@
 ---
-title: "How Atrium room credits work"
+title: "How room credits work at the Atrium"
 description: "How Atrium members use room credits to book meeting rooms, the studio and the performance space: what a credit is worth, what rooms cost and refresh rules."
 date: 2026-11-18T12:00:00.000Z
 author: "Vertical Life"
@@ -9,7 +9,7 @@ faqs:
   - question: "How much is a room credit worth?"
     answer: "Each room credit is worth $10. Members spend credits instead of cash to book meeting rooms, the production studio and the performance space by the hour."
   - question: "Do unused room credits roll over?"
-    answer: "No. Credits refresh monthly and don't roll over. If you need more, you can add extra credits at $10 each."
+    answer: "No. Unused credits don't roll over. Tier 1 and Tier 2 credits refresh monthly and private office credits refresh quarterly. If you need more, you can add extra credits at $10 each."
   - question: "Can non-members book rooms at the Atrium?"
     answer: "Yes. Anyone can book at public rates: $36 an hour for a meeting room, $60 an hour for the production studio and $125 an hour for the performance space."
   - question: "How many credits does a 2-hour team meeting cost?"
@@ -46,7 +46,7 @@ You don't have to be a member to book. Anyone can use these rooms at public rate
 | Production studio | 5 | $50 | $60 |
 | Performance space | 10 | $100 | $125 |
 
-In every room, the member cost is lower than the public rate.
+Members pay $6 to $25 an hour less than the public rate, depending on the room.
 
 ## How many credits each package includes
 
@@ -60,7 +60,7 @@ Tier 1 includes unlimited coworking. Tier 2 adds a dedicated desk. The private o
 
 ## When credits refresh
 
-Credits refresh monthly and don't roll over, so it pays to plan your bookings instead of saving them up. Private office packages receive their credits by the quarter: 108 every quarter.
+Tier 1 and Tier 2 credits refresh monthly. Private office packages receive 108 credits every quarter instead. Either way, credits don't roll over, so it pays to plan your bookings instead of saving them up.
 
 Need more than your package includes? You can add extra credits anytime at $10 each.
 
@@ -78,7 +78,7 @@ Here's what common bookings look like in credits:
 
 We built the Atrium so Kingdom-minded businesses, nonprofits and community members could work, meet and create under one roof. The rooms are a big part of that. They're where a team trains, a message gets recorded and people gather around something that matters.
 
-Credits keep it simple. Your package covers your regular room needs, the math is easy, and the rooms stay open to the wider community at public rates.
+Credits keep it simple. Your package covers your regular room needs and the math is easy. The rooms stay open to the wider community at public rates.
 
 ## See the rooms for yourself
 

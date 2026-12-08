@@ -1,12 +1,12 @@
 {
-  "title": "What's the Ecosystem? Kingdom-Minded Companies | Vertical Life",
-  "description": "Meet Vertical Immersive and Vertical Wealth: the Kingdom-minded companies in Vertical Life's ecosystem, with the Atrium as their home.",
+  "title": "Our Ecosystem of Kingdom-Minded Companies | Vertical Life",
+  "description": "Meet Vertical Immersive, Vertical Wealth and the partners and champions in Vertical Life's ecosystem, with a shared home at the Atrium near Carmel, Indiana.",
   "blocks": [
     {
       "_template": "hero",
       "eyebrow": "Vertical Life's Ecosystem",
       "headline": "What's the ecosystem?",
-      "body": "A collection of Kingdom-minded partners working together to create an impact in their community. Through partnerships, we can achieve remarkable Kingdom impact together. Join us on this pursuit!",
+      "body": "Vertical Life builds companies and cultivates partners and champions. The Atrium is where it all comes together, so people can connect faith, purpose and work in one place.",
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/08f97603-b66a-4472-bd1f-05e33ea7af5f/VLpeople.png",
       "imageAlt": "People from our community",
       "imageFit": "whole",
@@ -40,7 +40,7 @@
         },
         {
           "title": "Champions",
-          "body": "People who champion the vision and help advance the mission."
+          "body": "People who believe in the vision and give their time, voice or resources to it."
         },
         {
           "title": "Community",
@@ -60,7 +60,7 @@
           "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w",
           "imageAlt": "Vertical Immersive",
           "imageIsLogo": true,
-          "title": "Higher education reimagined",
+          "title": "Prepare for immeasurably more",
           "body": "A two-year program preparing the next generation of leaders for real-world impact through faith-driven study and mentorship.",
           "linkLabel": "Explore Vertical Immersive",
           "linkHref": "/vertical-immersive"
@@ -70,7 +70,7 @@
           "imageAlt": "Vertical Wealth",
           "imageIsLogo": true,
           "title": "Kingdom-minded stewardship",
-          "body": "Leaving a legacy through Kingdom-minded financial growth and stewardship, helping believers align resources with purpose.",
+          "body": "Fiduciary, fee-based financial planning grounded in biblical stewardship, helping believers live boldly, give generously and leave a legacy.",
           "linkLabel": "Explore Vertical Wealth",
           "linkHref": "/vertical-wealth"
         }

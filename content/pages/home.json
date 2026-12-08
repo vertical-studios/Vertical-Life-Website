@@ -38,13 +38,15 @@
         },
         {
           "title": "Vertical Immersive",
-          "text": "Higher education reimagined: a two-year program that prepares young adults to lead through faith-driven study and mentorship.",
-          "href": "/vertical-immersive"
+          "text": "A two-year, Christ-centered program where young adults do real client work, learn from mentors and grow in their faith.",
+          "href": "/vertical-immersive",
+          "linkLabel": "Explore Vertical Immersive"
         },
         {
           "title": "Vertical Wealth",
-          "text": "Kingdom-minded financial growth and stewardship that helps believers align their resources with purpose.",
-          "href": "/vertical-wealth"
+          "text": "Fiduciary, fee-based financial planning that helps believers align their resources with purpose.",
+          "href": "/vertical-wealth",
+          "linkLabel": "Explore Vertical Wealth"
         }
       ]
     },
@@ -130,7 +132,7 @@
           "public": "$125"
         }
       ],
-      "note": "Members book with credits at $10 each. Credits refresh monthly and don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
+      "note": "Rates are per hour. Members book with credits at $10 each. Tier 1 and Tier 2 credits refresh monthly, and private office credits refresh quarterly. Credits don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
     },
     {
       "_template": "imageText",
@@ -219,14 +221,14 @@
       "body": "Free tools from Vertical Life for your faith, your work and your leadership.",
       "items": [
         {
-          "eyebrow": "Free download",
+          "eyebrow": "Free Download",
           "title": "The Spiritual Fitcheck",
           "body": "A simple check-in on where you are with God and where you want to grow.",
           "linkLabel": "Download the Fitcheck",
           "linkHref": "https://www.thevertical.life/s/Spiritual-Fitcheck.pdf"
         },
         {
-          "eyebrow": "Free download",
+          "eyebrow": "Free Download",
           "title": "The Vertical Framework",
           "body": "The framework behind how Vertical Life connects faith, work and purpose.",
           "linkLabel": "Download the Framework",
@@ -260,7 +262,7 @@
       "_template": "ctaBanner",
       "heading": "Come see the Atrium",
       "tone": "yellow",
-      "body": "Every package and price is on the Atrium page. Plan a visit and we'll send the pricing sheet and a link to book your tour.",
+      "body": "Plan a visit and we'll email the pricing sheet, text you within 2 hours and send a link to book your tour.",
       "buttons": [
         {
           "label": "Visit the Atrium",

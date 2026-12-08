@@ -1,12 +1,12 @@
 {
-  "title": "Vertical Immersive | Higher Education Reimagined | Vertical Life",
-  "description": "Vertical Immersive is a two-year, debt-free, Christ-centered program where young adults discover how God wired them and do real work for real businesses.",
+  "title": "Vertical Immersive | Christ-Centered Program | Vertical Life",
+  "description": "Vertical Immersive is a two-year, Christ-centered program in Carmel where young adults do real work for real businesses. 99% of students graduate debt free.",
   "blocks": [
     {
       "_template": "hero",
       "eyebrow": "Vertical Immersive",
       "headline": "Higher education, rebuilt around calling",
-      "body": "A two-year, debt-free, Christ-centered program where young adults start their first semester doing real work for real businesses.",
+      "body": "A two-year, Christ-centered program where young adults do real work for real businesses from their first semester. 99% of students graduate debt free.",
       "buttons": [
         {
           "label": "Visit Vertical Immersive",
@@ -14,7 +14,7 @@
           "style": "primary"
         },
         {
-          "label": "Book a Tour",
+          "label": "Schedule a Tour",
           "href": "https://www.verticalimmersive.life/tour",
           "style": "secondary"
         }
@@ -24,7 +24,7 @@
       "_template": "richText",
       "heading": "Where the next generation gets formed",
       "tone": "white",
-      "body": "Vertical Immersive is the education arm of Vertical Life. Instead of four years and a stack of loans, students spend two years discovering how God wired them and building a learning path around it.\n\nLearning happens through real work, mentors and discipleship. In year two, students have the opportunity to secure a paid apprenticeship of their own.\n\n**They graduate with real experience, a professional network and a faith that holds up under pressure.**",
+      "body": "Vertical Immersive is the education arm of Vertical Life. Direction before debt: students spend two years discovering how God wired them and building a learning path around it.\n\nLearning happens through real work, mentors and discipleship. In year two, students have the opportunity to secure a paid apprenticeship of their own.\n\n**They graduate with real experience, a professional network and a faith that holds up under pressure.**",
       "buttons": [
         {
           "label": "Explore the Ecosystem",
@@ -48,7 +48,7 @@
           "body": "Students do real work for real businesses from their first semester, including the Vertical companies."
         },
         {
-          "title": "Mentors, not lectures",
+          "title": "Coached by working professionals",
           "body": "Learn from leaders and business owners who do the work every day."
         }
       ],
@@ -67,7 +67,7 @@
       "body": "Explore programs, tours and admissions on the Vertical Immersive site, or book a tour to see it for yourself.",
       "buttons": [
         {
-          "label": "Book a Tour",
+          "label": "Schedule a Tour",
           "href": "https://www.verticalimmersive.life/tour",
           "style": "primary"
         },

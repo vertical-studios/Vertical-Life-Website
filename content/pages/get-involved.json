@@ -1,6 +1,6 @@
 {
-  "title": "Get Involved | Partner with Vertical Life",
-  "description": "Join a community of Kingdom-minded people and organizations. Partner with Vertical Life, support the mission and help build what's next for greater impact.",
+  "title": "Get Involved | Partner with Vertical Life near Carmel",
+  "description": "Partner with Vertical Life and help Kingdom-minded people connect faith, purpose and work. Tell us about you, and someone from our team will follow up.",
   "blocks": [
     {
       "_template": "hero",
@@ -27,7 +27,7 @@
       "_template": "embed",
       "anchor": "form",
       "heading": "Join us on the journey",
-      "body": "Our partners get access to meaningful opportunities and a support system that shares their values and a Kingdom-oriented mindset. Tell us a little about you, and someone from Vertical Life will follow up.",
+      "body": "Partners join a network of Kingdom-minded organizations that share their values and support each other's work. Tell us a little about you, and someone from Vertical Life will follow up.",
       "kind": "form",
       "widgetId": "57e6z1YgkknRckzHqdxz",
       "height": 720,
@@ -79,7 +79,7 @@
       "_template": "ctaBanner",
       "heading": "Help build what's next",
       "tone": "yellow",
-      "body": "Partner with Vertical Life and join a community that shares your values and your Kingdom-oriented mindset.",
+      "body": "Tell us a little about you and how you'd like to help. Someone from Vertical Life will follow up personally.",
       "buttons": [
         {
           "label": "Fill Out the Form",

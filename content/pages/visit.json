@@ -1,6 +1,6 @@
 {
   "title": "Visit the Atrium | Pricing Sheet and Tours | Vertical Life",
-  "description": "Plan a visit to the Atrium in Carmel. Fill out one short form and we'll send the pricing sheet, text you within 2 hours and share a link to book your tour.",
+  "description": "Plan a visit to the Atrium near Carmel. Fill out one short form and we'll send the pricing sheet, text you within 2 hours and share a link to book your tour.",
   "blocks": [
     {
       "_template": "hero",
@@ -57,6 +57,24 @@
         {
           "question": "Who should I call with questions?",
           "answer": "Call [317-779-2497](tel:3177792497) or email [hello@thevertical.life](mailto:hello@thevertical.life)."
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Ready when you are",
+      "tone": "yellow",
+      "body": "One short form gets you the pricing sheet, a text from us within 2 hours and a link to book your tour.",
+      "buttons": [
+        {
+          "label": "Fill Out the Form",
+          "href": "#plan",
+          "style": "primary"
+        },
+        {
+          "label": "See Packages",
+          "href": "/the-atrium#packages",
+          "style": "secondary"
         }
       ]
     }

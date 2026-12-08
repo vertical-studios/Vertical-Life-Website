@@ -1,6 +1,6 @@
 {
   "title": "Christian Coworking in Carmel | The Atrium | Vertical Life",
-  "description": "Faith-minded coworking on N Meridian St near Carmel. Memberships from $150 a month, dedicated desks, private offices and bookable meeting and event space.",
+  "description": "Faith-minded coworking on N Meridian St near Carmel. Memberships from $150 a month, dedicated desks, private offices and rooms you can book by the hour.",
   "blocks": [
     {
       "_template": "hero",
@@ -28,7 +28,7 @@
       "items": [
         {
           "value": "$150",
-          "label": "Memberships from, a month"
+          "label": "A month to start"
         },
         {
           "value": "15",
@@ -126,7 +126,7 @@
           "public": "$125"
         }
       ],
-      "note": "Members book with credits at $10 each. Credits refresh monthly and don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
+      "note": "Rates are per hour. Members book with credits at $10 each. Tier 1 and Tier 2 credits refresh monthly, and private office credits refresh quarterly. Credits don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
     },
     {
       "_template": "imageText",
@@ -156,7 +156,7 @@
       "items": [
         {
           "question": "How do room credits work?",
-          "answer": "Members book rooms with credits instead of cash. Each credit is $10. Credits refresh monthly and don't roll over, and you can add more anytime at $10 each."
+          "answer": "Members book rooms with credits instead of cash. Each credit is $10. Tier 1 and Tier 2 credits refresh monthly and private office credits refresh quarterly. Credits don't roll over, and you can add more anytime at $10 each."
         },
         {
           "question": "Can non-members book a room?",
@@ -168,11 +168,11 @@
         },
         {
           "question": "Are there conference rooms?",
-          "answer": "Our former conference rooms are now meeting rooms, booked with credits like the rest."
+          "answer": "Yes. Our meeting rooms work as conference rooms for trainings, workshops and team meetings. Members book them with credits, and anyone can book them at $36 an hour."
         },
         {
           "question": "How do I tour the space?",
-          "answer": "Fill out the form on the [visit page](/visit). We'll email the pricing sheet, text you within 2 hours, and send a link to book your tour."
+          "answer": "Fill out the form on the [visit page](/visit). We'll email the pricing sheet, text you within 2 hours and send a link to book your tour."
         },
         {
           "question": "Where is the Atrium?",

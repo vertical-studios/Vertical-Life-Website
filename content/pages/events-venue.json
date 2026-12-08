@@ -66,14 +66,14 @@
           "public": "$125"
         }
       ],
-      "note": "Prices are per hour. Member credits refresh monthly and don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
+      "note": "Prices are per hour. Member credits refresh monthly (quarterly for private offices) and don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
     },
     {
       "_template": "richText",
       "anchor": "event-space",
       "heading": "Event space: coming soon",
       "tone": "dark",
-      "body": "The Atrium's event space is home to a church on Sundays. We expect to open it for event bookings in early 2027.\n\nPlanning something for next year? [Contact us](/contact) to ask about the event space, or book the performance space today for performances, events and large gatherings.",
+      "body": "The Atrium's event space is home to a church on Sundays. We expect to open it for event bookings in early 2027.\n\nPlanning something for 2027? [Contact us](/contact) to ask about the event space, or book the performance space today for performances, events and large gatherings.",
       "buttons": [
         {
           "label": "Ask About the Event Space",

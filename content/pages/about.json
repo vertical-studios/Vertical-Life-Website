@@ -1,5 +1,5 @@
 {
-  "title": "Who We Are and Our Values | Vertical Life",
+  "title": "Who We Are: Our Story, Team and Values | Vertical Life",
   "description": "Meet the team behind Vertical Life, read our founder story and explore the five values that help believers live Monday through Sunday as followers of Christ.",
   "blocks": [
     {
@@ -26,7 +26,7 @@
       "_template": "richText",
       "heading": "Born in a place of surrender",
       "tone": "dark",
-      "body": "**Vertical Life was born in a place of surrender: a moment when I finally recognized that everything we have truly belongs to God.**\n\nOur time, our talent, our treasure…all His. At the end of myself, I simply said, *“Here I am, Lord. Use me.”* And God answered!\n\nHe showed me how I had once poured my ambition into building my own kingdom, and how He now wanted to redeem that same drive to build and expand His.\n\nThen He handed me a God-sized, impossible calling, one I could never accomplish alone, and that's the journey that brought us here.\n\n**Brian Wheeler, Chief Vision Officer**"
+      "body": "**Vertical Life was born in a place of surrender: a moment when I finally recognized that everything we have truly belongs to God.**\n\nOur time, our talent, our treasure: all His. At the end of myself, I simply said, *\"Here I am, Lord. Use me.\"* And God answered!\n\nHe showed me how I had once poured my ambition into building my own kingdom, and how He now wanted to redeem that same drive to build and expand His.\n\nThen He handed me a God-sized, impossible calling, one I could never accomplish alone, and that's the journey that brought us here.\n\n**Brian Wheeler, Chief Vision Officer**"
     },
     {
       "_template": "video",
@@ -50,7 +50,7 @@
       "heading": "Following Christ, Monday through Sunday",
       "tone": "white",
       "imageSide": "left",
-      "body": "At Vertical Life, we believe all our work should glorify God. Our Monday through Friday lives should flow into our Sundays, creating a lifestyle of sacrifice for the Kingdom of God.\n\nMost believers live with their faith inside a box. At Vertical, we believe that when it comes to faith, **there is no box**. Our faith should define our approach to our career focus, our finances and our family.",
+      "body": "At Vertical Life, we believe all our work should glorify God. Our Monday through Friday lives should flow into our Sundays, creating a lifestyle of sacrifice for the Kingdom of God.\n\nMany believers keep their faith inside a box. At Vertical Life, we believe that when it comes to faith, **there is no box**. Our faith should define our approach to our career focus, our finances and our family.",
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/7d4307ef-2952-4c78-b046-ac26dfcef901/VL+Ecosystem+Graphic+FINAL.png",
       "imageAlt": "Comparison graphic of an unaligned life as a collapsed mountain and a vertical life as an ascending mountain, with faith, family, career, finances, health, relationships, education, recreation, service and spiritual growth",
       "imageFit": "whole",
@@ -131,14 +131,14 @@
     {
       "_template": "verse",
       "tone": "dark",
-      "text": "Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us",
+      "text": "Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us.",
       "reference": "Ephesians 3:20"
     },
     {
       "_template": "ctaBanner",
       "heading": "Join us for Kingdom impact",
       "tone": "yellow",
-      "body": "Ephesians 3:20 isn't just a nice idea; it's a promise we're watching come true, over and over. Come see the Atrium, or find your place in the ecosystem.",
+      "body": "We've watched Ephesians 3:20 come true here again and again. Come see the Atrium, or find your place in the ecosystem.",
       "buttons": [
         {
           "label": "Visit the Atrium",
