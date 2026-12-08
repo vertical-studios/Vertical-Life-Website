@@ -53,6 +53,7 @@
       "body": "At Vertical Life, we believe all our work should glorify God. Our Monday through Friday lives should flow into our Sundays, creating a lifestyle of sacrifice for the Kingdom of God.\n\nMost believers live with their faith inside a box. At Vertical, we believe that when it comes to faith, **there is no box**. Our faith should define our approach to our career focus, our finances and our family.",
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/7d4307ef-2952-4c78-b046-ac26dfcef901/VL+Ecosystem+Graphic+FINAL.png",
       "imageAlt": "Comparison graphic of an unaligned life as a collapsed mountain and a vertical life as an ascending mountain, with faith, family, career, finances, health, relationships, education, recreation, service and spiritual growth",
+      "imageFit": "whole",
       "buttons": [
         {
           "label": "Download the Vertical Framework",
@@ -107,18 +108,21 @@
         {
           "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/973eec2c-2d61-46d1-8b22-fefb2488bc53/14+%281%29.jpg",
           "imageAlt": "Brian Wheeler",
+          "imageFit": "face",
           "title": "Brian Wheeler",
           "body": "Chief Vision Officer"
         },
         {
           "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/e3e479df-3eb4-42af-946d-475535285a76/11+%281%29.jpg",
           "imageAlt": "Susan Rozzi",
+          "imageFit": "face",
           "title": "Susan Rozzi",
           "body": "Chief Executive Officer"
         },
         {
           "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/5f6c87ad-ac29-41c9-adf3-9e9dbeb1bca5/03+%281%29.jpg",
           "imageAlt": "Kaitlyn Smith",
+          "imageFit": "face",
           "title": "Kaitlyn Smith",
           "body": "Chief Operating Officer"
         }

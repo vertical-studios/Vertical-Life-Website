@@ -1,6 +1,14 @@
 import { defineConfig, type Template } from "tinacms";
 import { settingsFields, TITLE_CASE } from "./family-settings";
 
+// How an image sits in its frame. Fill crops it to the frame's shape (the default), Whole shows all of it
+// (graphics, logos, flyers, group photos) and Headshot keeps the face in view.
+const FIT_OPTIONS = [
+  { value: "fill", label: "Fill the frame (crops the edges)" },
+  { value: "whole", label: "Show the whole image (graphics, logos, flyers, group photos)" },
+  { value: "face", label: "Headshot (keeps the face in frame)" },
+];
+
 // ---------------------------------------------------------------------------
 // BLOCK LIBRARY (Vertical Life)
 // Apprentices build pages by stacking these approved sections. They edit the
@@ -37,6 +45,7 @@ const hero: Template = {
     { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
     { type: "image", name: "image", label: "Photo (shown in black and white)" },
     { type: "string", name: "imageAlt", label: "Photo description (for SEO and screen readers)" },
+    { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
     button,
   ],
 };
@@ -110,6 +119,7 @@ const imageText: Template = {
     { type: "string", name: "bullets", label: "Bullet points", list: true },
     { type: "image", name: "image", label: "Photo (shown in black and white)" },
     { type: "string", name: "imageAlt", label: "Photo description (for SEO and screen readers)" },
+    { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
     { type: "string", name: "imageSide", label: "Photo side", options: ["right", "left"] },
     tone(), anchor, button,
   ],
@@ -125,6 +135,7 @@ const cards: Template = {
       fields: [
         { type: "image", name: "image", label: "Image or logo (optional)" },
         { type: "string", name: "imageAlt", label: "Image description" },
+        { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
         { type: "boolean", name: "imageIsLogo", label: "This image is a logo (keep its colors, show it small)" },
         { type: "string", name: "eyebrow", label: "Small label above the title" },
         { type: "string", name: "title", label: "Title", required: true },
@@ -291,6 +302,7 @@ export default defineConfig({
           { type: "string", name: "category", label: "Category", options: ["Faith and Work", "The Atrium", "Leadership", "News"], required: true },
           { type: "image", name: "image", label: "Cover image" },
           { type: "string", name: "imageAlt", label: "Cover image description" },
+          { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
           { type: "boolean", name: "draft", label: "Draft (hidden from the site)" },
           {
             type: "object", name: "faqs", label: "FAQs (optional)", list: true,
