@@ -17,7 +17,9 @@ const { title, description, noindex, settings, schema, image, ogType = "website"
 const cleanPath =
   Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "").replace(/\/$/, "") || "/";
 const canonical = new URL(cleanPath, Astro.site);
-const ogImage = image || settings.ogImage;
+// og:image must be an absolute URL for link previews; uploads in public/ are site-relative.
+const ogSrc = image || settings.ogImage;
+const ogImage = ogSrc ? new URL(ogSrc, Astro.site).href : undefined;
 const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 // Vertical Life's Google Tag Manager container (Shawn's setup). Set PUBLIC_GTM_ID in Vercel.
 // Tags fire on the real domain, and on previews only when Tag Assistant (gtm_debug) is open,

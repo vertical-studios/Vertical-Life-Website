@@ -31,7 +31,7 @@ const heroImage = blocks.find((b) => b._template === "hero" && b.image)?.image;
 
 const address = {
   "@type": "PostalAddress",
-  streetAddress: "10330 N Meridian St, Ste 300",
+  streetAddress: "10330 N Meridian St, Suite 300",
   addressLocality: "Indianapolis",
   addressRegion: "IN",
   postalCode: "46290",
@@ -66,7 +66,7 @@ const atriumSchema = slug === "the-atrium"
       name: "Vertical Life at the Atrium",
       description: page.description,
       url: `${SITE}/the-atrium`,
-      image: heroImage ? sized(heroImage, 1500) : settings.ogImage,
+      image: new URL(heroImage ? sized(heroImage, 1500) : settings.ogImage, SITE).href,
       telephone: settings.phone,
       address,
       priceRange: "$150 to $850 a month",
