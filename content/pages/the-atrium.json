@@ -9,7 +9,8 @@
       "body": "You were never meant to be two people: one version of you on Sunday, another on Monday. The Atrium is where those two finally meet, with businesses, nonprofits and community members working in the same building, on purpose.",
       "image": "/uploads/the-atrium.webp",
       "imageAlt": "The Atrium at 10330 N Meridian St",
-      "formWidgetId": "4oy1ifQLh87dXsM1L21h",
+      "formKind": "survey",
+      "formWidgetId": "3iDznbpvNXEfgKvcVHdS",
       "formHeading": "Get the pricing sheet",
       "formHeight": 760,
       "buttons": [
@@ -61,7 +62,7 @@
           ],
           "highlight": false,
           "buttonLabel": "Visit the Atrium",
-          "buttonHref": "/visit"
+          "buttonHref": "#plan"
         },
         {
           "name": "Tier 2",
@@ -75,7 +76,7 @@
           ],
           "highlight": false,
           "buttonLabel": "Visit the Atrium",
-          "buttonHref": "/visit"
+          "buttonHref": "#plan"
         },
         {
           "name": "Private office",
@@ -90,7 +91,7 @@
           ],
           "highlight": true,
           "buttonLabel": "Visit the Atrium",
-          "buttonHref": "/visit"
+          "buttonHref": "#plan"
         }
       ],
       "note": "Prices are per month. Every office comes with memberships, so you get the room and the community in one package."

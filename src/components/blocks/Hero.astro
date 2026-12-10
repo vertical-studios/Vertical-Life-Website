@@ -3,9 +3,12 @@ import Buttons from "../Buttons.astro";
 import { sized, srcset } from "../../lib/img";
 import { imageSize } from "../../lib/imagesize";
 import { tf } from "../../lib/tina";
-const { eyebrow, headline, body, image, imageAlt, imageFit, buttons, formWidgetId, formHeading, formHeight, index } = Astro.props;
-// A form, when set, takes the photo's place beside the headline.
-const form = formWidgetId ? { src: `https://api.leadconnectorhq.com/widget/form/${formWidgetId}`, h: formHeight || 760 } : null;
+const { eyebrow, headline, body, image, imageAlt, imageFit, buttons, formKind, formWidgetId, formHeading, formHeight, index } = Astro.props;
+// A form or survey, when set, takes the photo's place beside the headline.
+const survey = formKind === "survey";
+const form = formWidgetId
+  ? { src: `https://api.leadconnectorhq.com/widget/${survey ? "survey" : "form"}/${formWidgetId}`, h: formHeight || 760, frameId: survey ? formWidgetId : `inline-${formWidgetId}` }
+  : null;
 const showImage = image && !form;
 const dims = showImage && imageFit === "whole" ? await imageSize(image) : null;
 const first = index === 0;
@@ -22,7 +25,7 @@ const Tag = first ? "h1" : "h2";
     {form && (
       <div class="form-card" id="plan">
         {formHeading && <h2 class="form-h" data-tina-field={tf(Astro.props, "formHeading")}>{formHeading}</h2>}
-        <div class="frame" style={`min-height:${form.h}px`} data-hl-src={form.src} data-hl-id={formWidgetId} data-hl-h={form.h} data-hl-title={formHeading || "Form"} data-tina-field={tf(Astro.props, "formWidgetId")}>
+        <div class="frame" style={`min-height:${form.h}px`} data-hl-src={form.src} data-hl-id={formWidgetId} data-hl-frame-id={form.frameId} data-hl-h={form.h} data-hl-title={formHeading || (survey ? "Survey" : "Form")} data-hl-scrolling={survey ? "no" : undefined} data-hl-consent={survey ? "1" : undefined} data-tina-field={tf(Astro.props, "formWidgetId")}>
           <noscript><a href={form.src}>Open the form</a></noscript>
           <p class="loading">Loading the form</p>
         </div>
