@@ -1,9 +1,12 @@
 ---
-// HighLevel forms and calendars load when the visitor scrolls near them.
+// HighLevel forms, surveys and calendars load when the visitor scrolls near them (see src/lib/highlevel.ts).
 import { tf } from "../../lib/tina";
 import { toneClass } from "../../lib/tone";
 const { heading, body, kind = "form", widgetId, height, anchor, tone = "white" } = Astro.props;
-const src = `https://api.leadconnectorhq.com/widget/${kind === "booking" ? "booking" : "form"}/${widgetId}`;
+const type = kind === "booking" ? "booking" : kind === "survey" ? "survey" : "form";
+const survey = type === "survey";
+const src = `https://api.leadconnectorhq.com/widget/${type}/${widgetId}`;
+const noun = type === "booking" ? "calendar" : type;
 const h = height || 720;
 ---
 <section class:list={["section embed", toneClass(tone)]} id={anchor || undefined} data-tina-field={tf(Astro.props)}>
@@ -12,9 +15,9 @@ const h = height || 720;
       {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
       {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     </div>
-    <div class="frame" style={`min-height:${h}px`} data-hl-src={src} data-hl-id={widgetId} data-hl-h={h} data-tina-field={tf(Astro.props, "widgetId")}>
-      <noscript><a href={src}>Open the {kind === "booking" ? "calendar" : "form"}</a></noscript>
-      <p class="loading">Loading the {kind === "booking" ? "calendar" : "form"}</p>
+    <div class="frame" style={`min-height:${h}px`} data-hl-src={src} data-hl-id={widgetId} data-hl-frame-id={survey ? widgetId : undefined} data-hl-h={h} data-hl-title={heading || undefined} data-hl-scrolling={survey ? "no" : undefined} data-hl-consent={survey ? "1" : undefined} data-tina-field={tf(Astro.props, "widgetId")}>
+      <noscript><a href={src}>Open the {noun}</a></noscript>
+      <p class="loading">Loading the {noun}</p>
     </div>
   </div>
 </section>

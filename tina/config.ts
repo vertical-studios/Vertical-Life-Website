@@ -200,7 +200,7 @@ const embed: Template = {
   fields: [
     { type: "string", name: "heading", label: "Heading" },
     { type: "string", name: "body", label: "Text beside the form", ui: { component: "textarea" } },
-    { type: "string", name: "kind", label: "Type", options: ["form", "booking"], required: true },
+    { type: "string", name: "kind", label: "Type", options: ["form", "survey", "booking"], required: true, description: "Match the HighLevel embed URL: /widget/form/, /widget/survey/ or /widget/booking/" },
     { type: "string", name: "widgetId", label: "HighLevel widget ID", description: "The ID at the end of the HighLevel embed URL", required: true },
     { type: "number", name: "height", label: "Height in px (default 720)" },
     tone(), anchor,
