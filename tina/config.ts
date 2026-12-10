@@ -46,6 +46,9 @@ const hero: Template = {
     { type: "image", name: "image", label: "Photo (shown in black and white)" },
     { type: "string", name: "imageAlt", label: "Photo description (for SEO and screen readers)" },
     { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
+    { type: "string", name: "formWidgetId", label: "Form beside the headline (HighLevel form ID)", description: "The ID at the end of the HighLevel form embed URL. When set, the form shows in place of the photo." },
+    { type: "string", name: "formHeading", label: "Form heading" },
+    { type: "number", name: "formHeight", label: "Form height in px (default 760)" },
     button,
   ],
 };

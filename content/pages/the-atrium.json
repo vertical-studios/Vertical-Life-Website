@@ -9,12 +9,10 @@
       "body": "You were never meant to be two people: one version of you on Sunday, another on Monday. The Atrium is where those two finally meet, with businesses, nonprofits and community members working in the same building, on purpose.",
       "image": "/uploads/the-atrium.webp",
       "imageAlt": "The Atrium at 10330 N Meridian St",
+      "formWidgetId": "4oy1ifQLh87dXsM1L21h",
+      "formHeading": "Get the pricing sheet",
+      "formHeight": 760,
       "buttons": [
-        {
-          "label": "Visit the Atrium",
-          "href": "/visit",
-          "style": "primary"
-        },
         {
           "label": "See Packages",
           "href": "#packages",
@@ -172,7 +170,7 @@
         },
         {
           "question": "How do I tour the space?",
-          "answer": "Fill out the form on the [visit page](/visit). We'll email the pricing sheet, text you within 2 hours and send a link to book your tour."
+          "answer": "Fill out the form at the top of this page. We'll email the pricing sheet, text you within 2 hours and send a link to book your tour."
         },
         {
           "question": "Where is the Atrium?",

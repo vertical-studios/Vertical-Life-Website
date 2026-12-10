@@ -3,12 +3,15 @@ import Buttons from "../Buttons.astro";
 import { sized, srcset } from "../../lib/img";
 import { imageSize } from "../../lib/imagesize";
 import { tf } from "../../lib/tina";
-const { eyebrow, headline, body, image, imageAlt, imageFit, buttons, index } = Astro.props;
-const dims = imageFit === "whole" ? await imageSize(image) : null;
+const { eyebrow, headline, body, image, imageAlt, imageFit, buttons, formWidgetId, formHeading, formHeight, index } = Astro.props;
+// A form, when set, takes the photo's place beside the headline.
+const form = formWidgetId ? { src: `https://api.leadconnectorhq.com/widget/form/${formWidgetId}`, h: formHeight || 760 } : null;
+const showImage = image && !form;
+const dims = showImage && imageFit === "whole" ? await imageSize(image) : null;
 const first = index === 0;
 const Tag = first ? "h1" : "h2";
 ---
-<section class:list={["hero grain slant-bottom", { "has-img": image }]} data-tina-field={tf(Astro.props)}>
+<section class:list={["hero grain slant-bottom", { "has-img": showImage, "has-form": form }]} data-tina-field={tf(Astro.props)}>
   <div class="wrap inner">
     <div class="copy">
       {eyebrow && <p class="tag" data-tina-field={tf(Astro.props, "eyebrow")}>{eyebrow}</p>}
@@ -16,17 +19,35 @@ const Tag = first ? "h1" : "h2";
       {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
       <Buttons buttons={buttons} />
     </div>
-    {image && (
+    {form && (
+      <div class="form-card" id="plan">
+        {formHeading && <h2 class="form-h" data-tina-field={tf(Astro.props, "formHeading")}>{formHeading}</h2>}
+        <div class="frame" style={`min-height:${form.h}px`} data-hl-src={form.src} data-hl-id={formWidgetId} data-hl-h={form.h} data-hl-title={formHeading || "Form"} data-tina-field={tf(Astro.props, "formWidgetId")}>
+          <noscript><a href={form.src}>Open the form</a></noscript>
+          <p class="loading">Loading the form</p>
+        </div>
+      </div>
+    )}
+    {showImage && (
       <figure class="media" data-tina-field={tf(Astro.props, "image")}>
         <img class:list={["photo", imageFit && imageFit !== "fill" && `fit-${imageFit}`]} style={dims ? `aspect-ratio: ${dims.w} / ${dims.h}` : undefined} src={sized(image, 1500)} srcset={srcset(image)} sizes="(max-width: 900px) 100vw, 46vw" alt={imageAlt || ""} loading={first ? "eager" : "lazy"} fetchpriority={first ? "high" : "auto"} />
       </figure>
     )}
   </div>
 </section>
+<script>
+  import { initHighLevel } from "../../lib/highlevel";
+  initHighLevel();
+</script>
 <style>
   .hero { padding-block: clamp(56px, 8vw, 104px) clamp(96px, 12vw, 152px); }
   .inner { display: grid; gap: clamp(32px, 5vw, 64px); align-items: center; }
   .has-img .inner { grid-template-columns: 1.05fr 1fr; }
+  .has-form .inner { grid-template-columns: 1fr 1fr; align-items: start; }
+  .form-card { background: var(--white); color: var(--black); border: 2px solid var(--black); box-shadow: var(--shadow) var(--shadow) 0 var(--yellow); }
+  .form-h { color: var(--black); font-size: var(--fs-card); max-width: none; padding: 22px 24px 0; margin: 0; }
+  .loading { padding: 24px; color: var(--black); font-weight: 500; }
+  @media (max-width: 900px) { .has-form .inner { grid-template-columns: 1fr; } }
   h1, h2 { color: var(--yellow); max-width: 16ch; }
   h2 { font-size: var(--fs-h1); }
   .media { margin: 0; box-shadow: var(--shadow) var(--shadow) 0 var(--yellow); }
