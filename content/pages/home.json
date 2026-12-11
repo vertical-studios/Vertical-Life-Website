@@ -3,10 +3,9 @@
   "description": "One home for Kingdom-minded work in Carmel: coworking, desks and private offices at the Atrium, plus the Vertical companies that help you learn, grow and lead.",
   "blocks": [
     {
-      "_template": "hero",
       "eyebrow": "Vertical Life at the Atrium",
       "headline": "Connect faith, work and purpose",
-      "body": "One home for Kingdom-minded work in Carmel: coworking and offices at the Atrium, plus the Vertical companies that help you learn, grow and lead.",
+      "body": "One home for Kingdom-minded work in north Indianapolis: coworking and offices at the Atrium, plus the Vertical companies that help you learn, grow and lead.",
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/08f97603-b66a-4472-bd1f-05e33ea7af5f/VLpeople.png",
       "imageAlt": "People from our community",
       "imageFit": "whole",
@@ -21,13 +20,12 @@
           "href": "/ecosystem",
           "style": "secondary"
         }
-      ]
+      ],
+      "_template": "hero"
     },
     {
-      "_template": "hub",
       "heading": "One ecosystem, three ways in",
       "body": "Work at the Atrium, or find the Vertical company built for where you are.",
-      "tone": "dark",
       "tiles": [
         {
           "title": "The Atrium",
@@ -48,13 +46,12 @@
           "href": "/vertical-wealth",
           "linkLabel": "Explore Vertical Wealth"
         }
-      ]
+      ],
+      "tone": "dark",
+      "_template": "hub"
     },
     {
-      "_template": "pricing",
-      "anchor": "packages",
       "heading": "Pick your place at the Atrium",
-      "tone": "dark",
       "body": "One version of you on Sunday, another on Monday. The Atrium is where those two finally meet. Every package includes the community.",
       "tiers": [
         {
@@ -101,13 +98,13 @@
           "buttonHref": "/visit"
         }
       ],
-      "note": "Prices are per month. 15 private offices are available."
+      "note": "Prices are per month. 15 private offices are available.",
+      "tone": "dark",
+      "anchor": "packages",
+      "_template": "pricing"
     },
     {
-      "_template": "rooms",
-      "anchor": "rooms",
       "heading": "Rooms most offices don't have",
-      "tone": "white",
       "body": "Meeting rooms, a production studio and a performance space, on site. Members book with credits; anyone can book at public rates.",
       "rows": [
         {
@@ -132,14 +129,14 @@
           "public": "$125"
         }
       ],
-      "note": "Rates are per hour. Members book with credits at $10 each. Tier 1 and Tier 2 credits refresh monthly, and private office credits refresh quarterly. Credits don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
+      "note": "Rates are per hour. Members book with credits at $10 each. Tier 1 and Tier 2 credits refresh monthly, and private office credits refresh quarterly. Credits don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines.",
+      "tone": "white",
+      "anchor": "rooms",
+      "_template": "rooms"
     },
     {
-      "_template": "imageText",
       "heading": "Faith doesn't clock out at nine",
-      "tone": "dark",
-      "imageSide": "right",
-      "body": "You've sat in the meeting where you softened a conviction to keep things comfortable. You've prayed about a decision alone, then made it alone.\n\n**That is normal. It is not necessary.** The Atrium puts faith-led builders in one building, so the person who shares your compass works down the hall.",
+      "body": "You've sat in the meeting where you softened a conviction to keep things comfortable. You've prayed about a decision alone, then made it alone.\n\n**That is normal. It is not necessary.** The Atrium puts faith-led builders in one building, so the person who shares your compass works down the hall.\n",
       "bullets": [
         "A community that shares your compass",
         "Seminars, workshops and collaboration",
@@ -147,22 +144,24 @@
       ],
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/ff78a2fd-536b-4d12-8173-fdb0e8ebf84a/Event+Space.jpg",
       "imageAlt": "The event space at the Atrium",
+      "imageSide": "right",
+      "tone": "dark",
       "buttons": [
         {
           "label": "See the Atrium",
           "href": "/the-atrium",
           "style": "secondary"
         }
-      ]
+      ],
+      "_template": "imageText"
     },
     {
-      "_template": "imageText",
       "heading": "Why Vertical Life exists",
-      "tone": "white",
-      "imageSide": "left",
-      "body": "People flourish when faith, purpose and work are integrated rather than separated, and people grow best in community, not isolation.\n\nVertical Life connects a family of Kingdom-minded companies under one roof: education through **Vertical Immersive** and financial stewardship through **Vertical Wealth**. The Atrium gives that ecosystem a physical home.",
+      "body": "People flourish when faith, purpose and work are integrated rather than separated, and people grow best in community, not isolation.\n\nVertical Life connects a family of Kingdom-minded companies under one roof: education through **Vertical Immersive** and financial stewardship through **Vertical Wealth**. The Atrium gives that ecosystem a physical home.\n",
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/7cf58ec6-e2cb-4372-87cf-f7c335c7ff9a/mountainteambw2.jpg",
       "imageAlt": "Vertical Life team members",
+      "imageSide": "left",
+      "tone": "white",
       "buttons": [
         {
           "label": "Explore the Ecosystem",
@@ -174,14 +173,11 @@
           "href": "/about",
           "style": "secondary"
         }
-      ]
+      ],
+      "_template": "imageText"
     },
     {
-      "_template": "cards",
-      "anchor": "values",
       "heading": "Live these values boldly",
-      "style": "plain",
-      "tone": "dark",
       "body": "Live these values boldly, and you'll watch every part of your life expand in clarity, purpose and real impact.",
       "items": [
         {
@@ -205,19 +201,20 @@
           "body": "We accomplish immeasurably more according to His power at work within us."
         }
       ],
+      "style": "plain",
+      "tone": "dark",
+      "anchor": "values",
       "buttons": [
         {
           "label": "Our Values",
           "href": "/about#values",
           "style": "secondary"
         }
-      ]
+      ],
+      "_template": "cards"
     },
     {
-      "_template": "cards",
       "heading": "Resources to grow deeper",
-      "style": "boxed",
-      "tone": "dark",
       "body": "Free tools from Vertical Life for your faith, your work and your leadership.",
       "items": [
         {
@@ -242,27 +239,29 @@
           "linkHref": "https://youtu.be/wE1yptUZSuQ"
         }
       ],
+      "style": "boxed",
+      "tone": "dark",
       "buttons": [
         {
           "label": "All Resources",
           "href": "/resources",
           "style": "secondary"
         }
-      ]
+      ],
+      "_template": "cards"
     },
     {
-      "_template": "video",
       "heading": "Experience the vision",
-      "tone": "dark",
+      "body": "As the ecosystem grows and new partners rise with us, the Atrium is the next faithful step: a physical home for Vertical Life.",
       "youtubeId": "dcLDJXDO4AI",
       "videoTitle": "Vertical Life's vision",
-      "body": "As the ecosystem grows and new partners rise with us, the Atrium is the next faithful step: a physical home for Vertical Life."
+      "tone": "dark",
+      "_template": "video"
     },
     {
-      "_template": "ctaBanner",
       "heading": "Come see the Atrium",
-      "tone": "yellow",
       "body": "Plan a visit and we'll email the pricing sheet, text you within 2 hours and send a link to book your tour.",
+      "tone": "yellow",
       "buttons": [
         {
           "label": "Book a Tour",
@@ -274,7 +273,8 @@
           "href": "/the-atrium#packages",
           "style": "secondary"
         }
-      ]
+      ],
+      "_template": "ctaBanner"
     }
   ]
 }
