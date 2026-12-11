@@ -17,7 +17,7 @@
           "style": "primary"
         },
         {
-          "label": "Visit the Atrium",
+          "label": "Book a Tour",
           "href": "/visit",
           "style": "secondary"
         }
@@ -121,7 +121,7 @@
       "body": "Join a community of individuals striving for Kingdom impact in all spheres of life. Start with a visit to the Atrium.",
       "buttons": [
         {
-          "label": "Visit the Atrium",
+          "label": "Book a Tour",
           "href": "/visit",
           "style": "primary"
         },

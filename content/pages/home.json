@@ -12,7 +12,7 @@
       "imageFit": "whole",
       "buttons": [
         {
-          "label": "Visit the Atrium",
+          "label": "Book a Tour",
           "href": "/visit",
           "style": "primary"
         },
@@ -68,7 +68,7 @@
             "The community, seminars and workshops"
           ],
           "highlight": false,
-          "buttonLabel": "Visit the Atrium",
+          "buttonLabel": "Book a Tour",
           "buttonHref": "/visit"
         },
         {
@@ -82,7 +82,7 @@
             "18 room credits every month"
           ],
           "highlight": false,
-          "buttonLabel": "Visit the Atrium",
+          "buttonLabel": "Book a Tour",
           "buttonHref": "/visit"
         },
         {
@@ -97,7 +97,7 @@
             "108 room credits every quarter"
           ],
           "highlight": true,
-          "buttonLabel": "Visit the Atrium",
+          "buttonLabel": "Book a Tour",
           "buttonHref": "/visit"
         }
       ],
@@ -265,7 +265,7 @@
       "body": "Plan a visit and we'll email the pricing sheet, text you within 2 hours and send a link to book your tour.",
       "buttons": [
         {
-          "label": "Visit the Atrium",
+          "label": "Book a Tour",
           "href": "/visit",
           "style": "primary"
         },

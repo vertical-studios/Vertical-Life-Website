@@ -17,7 +17,7 @@ const { heading, body, tiers = [], note, buttons, tone, anchor } = Astro.props;
           {t.features?.length > 0 && (
             <ul class="feat">{t.features.map((f: string, i: number) => <li data-tina-field={tf(t, "features", i)}>{f}</li>)}</ul>
           )}
-          {t.buttonHref && <a class="btn btn-primary" href={t.buttonHref} data-tina-field={tf(t, "buttonLabel")}>{t.buttonLabel || "Visit the Atrium"}</a>}
+          {t.buttonHref && <a class="btn btn-primary" href={t.buttonHref} data-tina-field={tf(t, "buttonLabel")}>{t.buttonLabel || "Book a Tour"}</a>}
         </li>
       ))}
     </ul>

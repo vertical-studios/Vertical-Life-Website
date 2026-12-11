@@ -9,7 +9,7 @@
       "body": "Call, email or come see the Atrium. Whether you're looking for a desk, a room or a way to partner with us, here's how to reach the team at Vertical Life.",
       "buttons": [
         {
-          "label": "Visit the Atrium",
+          "label": "Book a Tour",
           "href": "/visit",
           "style": "primary"
         },
@@ -111,7 +111,7 @@
       "body": "Fill out one short form. We'll email the pricing sheet, text you within 2 hours and send a link to book your tour.",
       "buttons": [
         {
-          "label": "Visit the Atrium",
+          "label": "Book a Tour",
           "href": "/visit",
           "style": "primary"
         },

@@ -61,7 +61,7 @@
             "The community, seminars and workshops"
           ],
           "highlight": false,
-          "buttonLabel": "Visit the Atrium",
+          "buttonLabel": "Book a Tour",
           "buttonHref": "#plan"
         },
         {
@@ -75,7 +75,7 @@
             "18 room credits every month"
           ],
           "highlight": false,
-          "buttonLabel": "Visit the Atrium",
+          "buttonLabel": "Book a Tour",
           "buttonHref": "#plan"
         },
         {
@@ -90,7 +90,7 @@
             "108 room credits every quarter"
           ],
           "highlight": true,
-          "buttonLabel": "Visit the Atrium",
+          "buttonLabel": "Book a Tour",
           "buttonHref": "#plan"
         }
       ],
@@ -186,7 +186,7 @@
       "body": "Membership starts with a conversation, not a contract. Walk the space, meet a few people and decide whether this is the room you've been looking for.",
       "buttons": [
         {
-          "label": "Visit the Atrium",
+          "label": "Book a Tour",
           "href": "/visit",
           "style": "primary"
         }
