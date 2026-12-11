@@ -3,7 +3,6 @@
   "description": "Faith-minded coworking on N Meridian St near Carmel. Memberships from $150 a month, dedicated desks, private offices and rooms you can book by the hour.",
   "blocks": [
     {
-      "_template": "hero",
       "eyebrow": "Vertical Life at the Atrium",
       "headline": "Christian coworking in Carmel",
       "body": "You were never meant to be two people: one version of you on Sunday, another on Monday. The Atrium is where those two finally meet, with businesses, nonprofits and community members working in the same building, on purpose.",
@@ -19,11 +18,10 @@
           "href": "#packages",
           "style": "secondary"
         }
-      ]
+      ],
+      "_template": "hero"
     },
     {
-      "_template": "stats",
-      "tone": "dark",
       "items": [
         {
           "value": "$150",
@@ -41,13 +39,12 @@
           "value": "3",
           "label": "Bookable room types"
         }
-      ]
+      ],
+      "tone": "dark",
+      "_template": "stats"
     },
     {
-      "_template": "pricing",
-      "anchor": "packages",
       "heading": "Packages and prices",
-      "tone": "dark",
       "body": "Solo memberships for one person, and private offices for teams. Every package includes the community.",
       "tiers": [
         {
@@ -94,13 +91,13 @@
           "buttonHref": "#plan"
         }
       ],
-      "note": "Prices are per month. Every office comes with memberships, so you get the room and the community in one package."
+      "note": "Every office comes with memberships, so you get the room and the community in one package.",
+      "tone": "dark",
+      "anchor": "packages",
+      "_template": "pricing"
     },
     {
-      "_template": "rooms",
-      "anchor": "rooms",
       "heading": "Meeting rooms and credits",
-      "tone": "white",
       "body": "Meeting rooms, the production studio and the performance space are open to anyone at public rates. Members book with credits instead of cash.",
       "rows": [
         {
@@ -125,33 +122,34 @@
           "public": "$125"
         }
       ],
-      "note": "Rates are per hour. Members book with credits at $10 each. Tier 1 and Tier 2 credits refresh monthly, and private office credits refresh quarterly. Credits don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines."
+      "note": "Rates are per hour. Members book with credits at $10 each. Tier 1 and Tier 2 credits refresh monthly, and private office credits refresh quarterly. Credits don't roll over; add more anytime at $10 a credit. Production studio and performance space bookings follow our booking guidelines.",
+      "tone": "white",
+      "anchor": "rooms",
+      "_template": "rooms"
     },
     {
-      "_template": "imageText",
       "heading": "Faith doesn't clock out at nine",
-      "tone": "dark",
-      "imageSide": "left",
-      "body": "Faith-led builders who show up for each other. Not a networking group. Not a small group. A working ecosystem.\n\nSeminars, workshops and the people who make both worth showing up for. Your next collaborator works down the hall.",
+      "body": "Faith-led builders who show up for each other. Not a networking group. Not a small group. A working ecosystem.\n\nSeminars, workshops and the people who make both worth showing up for. Your next collaborator works down the hall.\n",
       "bullets": [
         "A community that shares your compass",
         "Collaboration and learning opportunities",
         "Rooms most offices don't have"
       ],
       "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/b2f21589-e2e6-4e8d-b40c-06772017f1ae/Training+Room.jpg",
-      "imageAlt": "A meeting room at the Atrium"
+      "imageAlt": "A meeting room at the Atrium",
+      "imageSide": "left",
+      "tone": "dark",
+      "_template": "imageText"
     },
     {
-      "_template": "video",
       "heading": "The next chapter of Vertical Life",
-      "tone": "dark",
       "youtubeId": "mxf0x_e6fd4",
-      "videoTitle": "Welcome to the next chapter of Vertical Life"
+      "videoTitle": "Welcome to the next chapter of Vertical Life",
+      "tone": "dark",
+      "_template": "video"
     },
     {
-      "_template": "faq",
       "heading": "Atrium questions",
-      "tone": "dark",
       "items": [
         {
           "question": "How do room credits work?",
@@ -177,20 +175,22 @@
           "question": "Where is the Atrium?",
           "answer": "10330 N Meridian St, Suite 300, Indianapolis, IN 46290, on N Meridian near Carmel."
         }
-      ]
+      ],
+      "tone": "dark",
+      "_template": "faq"
     },
     {
-      "_template": "ctaBanner",
       "heading": "Come and see",
-      "tone": "yellow",
       "body": "Membership starts with a conversation, not a contract. Walk the space, meet a few people and decide whether this is the room you've been looking for.",
+      "tone": "yellow",
       "buttons": [
         {
           "label": "Book a Tour",
           "href": "/visit",
           "style": "primary"
         }
-      ]
+      ],
+      "_template": "ctaBanner"
     }
   ]
 }
