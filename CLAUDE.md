@@ -10,7 +10,7 @@ Vertical Life is the Kingdom-minded parent organization of the Vertical family. 
 - **Founder story:** Vertical Life was "born in a place of surrender" (see `content/pages/about.json`).
 - **Audiences:** Christian business owners, nonprofit leaders and professionals looking for a place to work, plus anyone exploring the companies.
 - **Calls to action:** Visit the Atrium (header button), book a room, explore the ecosystem.
-- **Contact:** hello@thevertical.life, 317-779-2497.
+- **Contact:** findyourpurpose@thevertical.life, 317-779-2497.
 
 ## Design and visual parameters
 
@@ -27,11 +27,12 @@ Vertical Life is the Kingdom-minded parent organization of the Vertical family. 
 - Cards (`.box`) are white on black with an 8px hard yellow shadow, inverted to black on white sections, with a black shadow on yellow.
 - Diagonals as accents: tags have a slanted right edge, and `.slant-bottom` cuts a section's bottom edge.
 - No gray, no circles, square corners. People photos in black and white (`.photo`).
+- Bebas text (headings, eyebrows, footer headings, nav, buttons) renders in Title Case through CSS (`text-transform: capitalize` in `global.css`), so "the Atrium" always shows as "The Atrium".
 - Fonts: Bebas Neue Pro from Adobe Fonts kit `qyr8bcu` (licensed for thevertical.life, www.thevertical.life, *.vercel.app and localhost), Roboto from Google Fonts.
 
 ## Working notes
 
-- Tina Cloud isn't connected yet, so `/admin` only works locally until `TINA_CLIENT_ID` and `TINA_TOKEN` are set in Vercel. The GTM ID (`PUBLIC_GTM_ID`) isn't set yet either.
+- Tina Cloud is connected for Production (`TINA_CLIENT_ID` and `TINA_TOKEN` set in Vercel), so `/admin` works on the live site; Preview builds still get a local-only editor. The GTM ID (`PUBLIC_GTM_ID`) isn't set yet either.
 
 <!-- VERTICAL FAMILY START: everything from here to VERTICAL FAMILY END is identical in all four site repos. Change it in one, copy it to the other three. -->
 

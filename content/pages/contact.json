@@ -37,9 +37,9 @@
         {
           "eyebrow": "Email",
           "title": "Email us",
-          "body": "[hello@thevertical.life](mailto:hello@thevertical.life)\n\nSend us a note and someone from the team will get back to you.",
+          "body": "[findyourpurpose@thevertical.life](mailto:findyourpurpose@thevertical.life)\n\nSend us a note and someone from the team will get back to you.",
           "linkLabel": "Send an Email",
-          "linkHref": "mailto:hello@thevertical.life"
+          "linkHref": "mailto:findyourpurpose@thevertical.life"
         },
         {
           "eyebrow": "Address",
@@ -117,7 +117,7 @@
         },
         {
           "label": "Email Us",
-          "href": "mailto:hello@thevertical.life",
+          "href": "mailto:findyourpurpose@thevertical.life",
           "style": "secondary"
         }
       ]

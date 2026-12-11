@@ -63,6 +63,10 @@ h1 { color: var(--yellow); }
 .slant-bottom { clip-path: polygon(0 0, 100% 0, 100% calc(100% - clamp(24px, 4vw, 56px)), 0 100%); }
 .tag { clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%); padding-right: 22px; }
 
+/* Bebas text renders in Title Case (headings, eyebrows, footer headings, nav, buttons, table heads), so editors type naturally
+   and "the Atrium" always reads "The Atrium". */
+h1, h2, h3, h4, .tag, .fh, .tagline, .btn, .top-link, .group-btn, .sec-h, .head, .logo-text { text-transform: capitalize; }
+
 /* Boxes with the brand's hard drop shadow */
 .box { background: var(--white); color: var(--black); box-shadow: var(--shadow) var(--shadow) 0 var(--yellow); --fg: var(--black); --bg: var(--white); --accent: var(--black); --line: var(--black); }
 .on-white .box { background: var(--black); color: var(--white); --fg: var(--white); --bg: var(--black); --accent: var(--yellow); --line: var(--white); }
