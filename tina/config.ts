@@ -45,7 +45,7 @@ const hero: Template = {
     { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
     { type: "image", name: "image", label: "Photo (shown in black and white)" },
     { type: "string", name: "imageAlt", label: "Photo description (for SEO and screen readers)" },
-    { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
+    { type: "string", name: "imageFit", label: "How the image fits", options: [...FIT_OPTIONS, { value: "cutout", label: "Cutout (transparent image of people, no frame)" }] },
     { type: "string", name: "formKind", label: "Form type beside the headline", options: ["form", "survey"], description: "Match the HighLevel embed URL: /widget/form/ or /widget/survey/. Default form." },
     { type: "string", name: "formWidgetId", label: "Form beside the headline (HighLevel form or survey ID)", description: "The ID at the end of the HighLevel embed URL. When set, it shows in place of the photo." },
     { type: "string", name: "formHeading", label: "Form heading" },

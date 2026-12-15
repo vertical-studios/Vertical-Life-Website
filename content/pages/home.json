@@ -6,9 +6,9 @@
       "eyebrow": "Vertical Life at the Atrium",
       "headline": "Connect faith, work and purpose",
       "body": "One home for Kingdom-minded work in north Indianapolis: coworking and offices at the Atrium, plus the Vertical companies that help you learn, grow and lead.",
-      "image": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/08f97603-b66a-4472-bd1f-05e33ea7af5f/VLpeople.png",
+      "image": "/uploads/vl-people.webp",
       "imageAlt": "People from our community",
-      "imageFit": "whole",
+      "imageFit": "cutout",
       "buttons": [
         {
           "label": "Book a Tour",
