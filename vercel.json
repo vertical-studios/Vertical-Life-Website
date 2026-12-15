@@ -37,6 +37,61 @@
       "source": "/vertical-studios",
       "destination": "/ecosystem",
       "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/store",
+      "destination": "/the-atrium#packages",
+      "permanent": true
+    },
+    {
+      "source": "/store/p/:slug",
+      "destination": "/the-atrium#packages",
+      "permanent": true
+    },
+    {
+      "source": "/an-evening-of-impact",
+      "destination": "/get-involved",
+      "permanent": true
+    },
+    {
+      "source": "/vertical-life-foundation-dinner",
+      "destination": "/get-involved",
+      "permanent": true
+    },
+    {
+      "source": "/wisdom-builders",
+      "destination": "/ecosystem",
+      "permanent": true
+    },
+    {
+      "source": "/vertical-immersive-1-1",
+      "destination": "/ecosystem",
+      "permanent": true
+    },
+    {
+      "source": "/vertical-immersive-1",
+      "destination": "/vertical-immersive",
+      "permanent": true
+    },
+    {
+      "source": "/vertical-wealth-1",
+      "destination": "/vertical-wealth",
+      "permanent": true
+    },
+    {
+      "source": "/blog/category/:name",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tag/:name",
+      "destination": "/blog",
+      "permanent": true
     }
   ],
   "headers": [
