@@ -10,7 +10,6 @@ import Video from "./blocks/Video.astro";
 import CtaBanner from "./blocks/CtaBanner.astro";
 import Faq from "./blocks/Faq.astro";
 import Embed from "./blocks/Embed.astro";
-import Store from "./blocks/Store.astro";
 import Testimonials from "./blocks/Testimonials.astro";
 import Verse from "./blocks/Verse.astro";
 import Stats from "./blocks/Stats.astro";
@@ -20,7 +19,7 @@ import PostList from "./blocks/PostList.astro";
 // Must match the template names in tina/config.ts
 const registry: Record<string, any> = {
   hero: Hero, hub: Hub, pricing: Pricing, rooms: Rooms, imageText: ImageText, cards: Cards,
-  richText: RichText, video: Video, ctaBanner: CtaBanner, faq: Faq, embed: Embed, store: Store,
+  richText: RichText, video: Video, ctaBanner: CtaBanner, faq: Faq, embed: Embed,
   testimonials: Testimonials, verse: Verse, stats: Stats, steps: Steps, postList: PostList,
 };
 const { blocks = [] } = Astro.props;

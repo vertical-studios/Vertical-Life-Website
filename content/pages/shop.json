@@ -6,28 +6,19 @@
       "_template": "hero",
       "eyebrow": "Vertical Life Merch",
       "headline": "Wear what you believe",
-      "body": "Shirts, hoodies and more, printed when you order and shipped to your door. Every piece supports the work of Vertical Life.",
+      "body": "Shirts, hoodies and more, printed when you order and shipped to your door. Every piece supports the work of Vertical Life. The store opens in a new tab.",
       "buttons": [
         {
-          "label": "Shop Below",
-          "href": "#store",
+          "label": "Shop the Merch",
+          "href": "https://verticallife.printify.me",
           "style": "primary"
         },
         {
-          "label": "Open the Store",
-          "href": "https://verticallife.printify.me",
+          "label": "Visit the Atrium",
+          "href": "/visit",
           "style": "secondary"
         }
       ]
-    },
-    {
-      "_template": "store",
-      "heading": "Shop the collection",
-      "body": "Pick your size, check out securely and we'll print it for you. Prefer a full screen? Open the store in its own tab.",
-      "storeUrl": "https://verticallife.printify.me",
-      "buttonLabel": "Open the Store",
-      "tone": "white",
-      "anchor": "store"
     },
     {
       "_template": "ctaBanner",

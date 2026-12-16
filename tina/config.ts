@@ -206,17 +206,6 @@ const embed: Template = {
     tone(), anchor,
   ],
 };
-const store: Template = {
-  name: "store", label: "Online store (Printify)",
-  fields: [
-    { type: "string", name: "heading", label: "Heading" },
-    { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
-    { type: "string", name: "storeUrl", label: "Store address", description: "The full store link, e.g. https://verticallife.printify.me", required: true },
-    { type: "string", name: "buttonLabel", label: "Button label (default Open the Store)", description: TITLE_CASE },
-    { type: "number", name: "height", label: "Height in px (default 900)" },
-    tone(), anchor,
-  ],
-};
 const testimonials: Template = {
   name: "testimonials", label: "Quotes",
   fields: [
@@ -274,7 +263,7 @@ const postList: Template = {
   ],
 };
 
-const blockTemplates = [hero, hub, pricing, rooms, imageText, cards, richText, video, ctaBanner, faq, embed, store, testimonials, verse, stats, steps, postList];
+const blockTemplates = [hero, hub, pricing, rooms, imageText, cards, richText, video, ctaBanner, faq, embed, testimonials, verse, stats, steps, postList];
 const link = (name: string, label: string, extra: any[] = []) => ({
   type: "object" as const, name, label, list: true,
   ui: { itemProps: (i: any) => ({ label: i?.label || "Link" }) },
