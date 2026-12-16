@@ -10,7 +10,7 @@
       "buttons": [
         {
           "label": "Shop the Merch",
-          "href": "https://verticallife.printify.me",
+          "href": "https://vertical-life.printify.me",
           "style": "primary"
         },
         {
@@ -56,7 +56,7 @@
       "buttons": [
         {
           "label": "Shop the Merch",
-          "href": "https://verticallife.printify.me",
+          "href": "https://vertical-life.printify.me",
           "style": "primary"
         }
       ]
@@ -112,7 +112,7 @@
       "items": [
         {
           "question": "How do the sizes fit?",
-          "answer": "Each product in the [store](https://verticallife.printify.me) has its own size guide. Check it before you order."
+          "answer": "Each product in the [store](https://vertical-life.printify.me) has its own size guide. Check it before you order."
         },
         {
           "question": "How long does shipping take?",
@@ -136,7 +136,7 @@
       "buttons": [
         {
           "label": "Shop the Merch",
-          "href": "https://verticallife.printify.me",
+          "href": "https://vertical-life.printify.me",
           "style": "primary"
         },
         {
