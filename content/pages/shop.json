@@ -1,0 +1,51 @@
+{
+  "title": "Shop | Vertical Life Merch",
+  "description": "Shop Vertical Life merch: shirts, hoodies and more, printed on demand and shipped to your door. Wear what you believe and support the work.",
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Vertical Life Merch",
+      "headline": "Wear what you believe",
+      "body": "Shirts, hoodies and more, printed when you order and shipped to your door. Every piece supports the work of Vertical Life.",
+      "buttons": [
+        {
+          "label": "Shop Below",
+          "href": "#store",
+          "style": "primary"
+        },
+        {
+          "label": "Open the Store",
+          "href": "https://verticallife.printify.me",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "store",
+      "heading": "Shop the collection",
+      "body": "Pick your size, check out securely and we'll print it for you. Prefer a full screen? Open the store in its own tab.",
+      "storeUrl": "https://verticallife.printify.me",
+      "buttonLabel": "Open the Store",
+      "tone": "white",
+      "anchor": "store"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Come work with us",
+      "tone": "yellow",
+      "body": "The Atrium is home base for Vertical Life. See the space, then plan a visit.",
+      "buttons": [
+        {
+          "label": "Visit the Atrium",
+          "href": "/visit",
+          "style": "primary"
+        },
+        {
+          "label": "See Packages",
+          "href": "/the-atrium#packages",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

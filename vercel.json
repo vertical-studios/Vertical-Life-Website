@@ -39,11 +39,6 @@
       "permanent": true
     },
     {
-      "source": "/shop",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/store",
       "destination": "/the-atrium#packages",
       "permanent": true
