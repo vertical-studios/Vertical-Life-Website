@@ -40,12 +40,12 @@
     },
     {
       "source": "/store",
-      "destination": "/the-atrium#packages",
+      "destination": "/shop",
       "permanent": true
     },
     {
       "source": "/store/p/:slug",
-      "destination": "/the-atrium#packages",
+      "destination": "/shop",
       "permanent": true
     },
     {
