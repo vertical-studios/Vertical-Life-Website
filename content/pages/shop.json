@@ -1,12 +1,138 @@
 {
   "title": "Shop | Vertical Life Merch",
-  "description": "Shop Vertical Life merch: shirts, hoodies and more, printed on demand and shipped to your door. Wear what you believe and support the work.",
+  "description": "Vertical Life merch: tees, hoodies and more with Kingdom-centered design. Every purchase helps fund culture days, trips and experiences for students.",
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "Vertical Life Merch",
-      "headline": "Wear what you believe",
-      "body": "Shirts, hoodies and more, printed when you order and shipped to your door. Every piece supports the work of Vertical Life. The store opens in a new tab.",
+      "eyebrow": "Faith, Purpose and Work Aligned",
+      "headline": "Wear what you are building",
+      "body": "Comfortable, well-made clothing with Kingdom-centered design. Every purchase helps fund student culture days, trips and experiences.",
+      "buttons": [
+        {
+          "label": "Shop the Merch",
+          "href": "https://verticallife.printify.me",
+          "style": "primary"
+        },
+        {
+          "label": "Where It Goes",
+          "href": "#funds",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Done as unto the Lord",
+      "tone": "yellow",
+      "style": "boxed",
+      "body": "Everything should be done as unto the Lord, and that includes what we make. We choose the best materials we can and hold every piece to that standard. Excellence is not about image. It is how we honor the One we serve.",
+      "items": [
+        {
+          "title": "Chosen with care",
+          "body": "We pick fabrics for softness, weight and durability, so each piece holds up wash after wash."
+        },
+        {
+          "title": "Built with purpose",
+          "body": "Every piece has a reason to exist, and every design says it quietly."
+        },
+        {
+          "title": "Funds students",
+          "body": "Your purchase supports culture days, trips and experiences for Vertical Immersive students."
+        }
+      ]
+    },
+    {
+      "_template": "verse",
+      "tone": "dark",
+      "text": "Whatever you do, work at it with all your heart, as working for the Lord.",
+      "reference": "Colossians 3:23"
+    },
+    {
+      "_template": "richText",
+      "anchor": "shop",
+      "heading": "Shop the collection",
+      "tone": "white",
+      "body": "Tees, hoodies and more, printed when you order and shipped to your door. Sizes, colors and prices are on each product in the store, which opens in a new tab.",
+      "buttons": [
+        {
+          "label": "Shop the Merch",
+          "href": "https://verticallife.printify.me",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "anchor": "story",
+      "heading": "Our story",
+      "tone": "dark",
+      "body": "Faith is not an add-on. It is not a category. It shows up in how you spend your Tuesday afternoon, how you run a meeting, how you make payroll.\n\nVertical Life is an ecosystem: education, business and community working together to develop people and multiply impact. This merch is one way to join it, and every piece carries our five values: Intention, Service, Innovation, Transformation and Achievement.",
+      "buttons": [
+        {
+          "label": "Read Our Values",
+          "href": "/about#values",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "anchor": "funds",
+      "heading": "Where your purchase goes",
+      "tone": "white",
+      "style": "boxed",
+      "body": "Vertical Immersive is debt-free, Christ-centered education, and part of Vertical Life's ecosystem. Your purchase helps fund the moments that shape its students.",
+      "items": [
+        {
+          "title": "Culture days",
+          "body": "Time together that builds community and character."
+        },
+        {
+          "title": "Trips",
+          "body": "Field trips and mission trips that put faith to work."
+        },
+        {
+          "title": "Experiences",
+          "body": "Real projects and real mentors, beyond the classroom."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Meet Vertical Immersive",
+          "href": "/vertical-immersive",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "anchor": "faq",
+      "heading": "Questions",
+      "tone": "dark",
+      "items": [
+        {
+          "question": "How do the sizes fit?",
+          "answer": "Each product in the [store](https://verticallife.printify.me) has its own size guide. Check it before you order."
+        },
+        {
+          "question": "How long does shipping take?",
+          "answer": "Every piece is printed when you order, then shipped to you. You'll see shipping options and costs at checkout."
+        },
+        {
+          "question": "Can I return an item?",
+          "answer": "Returns and exchanges follow the store's policy, linked at the bottom of every store page. Questions? Email [findyourpurpose@thevertical.life](mailto:findyourpurpose@thevertical.life)."
+        },
+        {
+          "question": "Where do the proceeds go?",
+          "answer": "To student culture days, trips and experiences at [Vertical Immersive](/vertical-immersive)."
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Made for immeasurably more",
+      "tone": "yellow",
+      "body": "Faith, purpose and work aligned.",
       "buttons": [
         {
           "label": "Shop the Merch",
@@ -16,24 +142,6 @@
         {
           "label": "Visit the Atrium",
           "href": "/visit",
-          "style": "secondary"
-        }
-      ]
-    },
-    {
-      "_template": "ctaBanner",
-      "heading": "Come work with us",
-      "tone": "yellow",
-      "body": "The Atrium is home base for Vertical Life. See the space, then plan a visit.",
-      "buttons": [
-        {
-          "label": "Visit the Atrium",
-          "href": "/visit",
-          "style": "primary"
-        },
-        {
-          "label": "See Packages",
-          "href": "/the-atrium#packages",
           "style": "secondary"
         }
       ]
